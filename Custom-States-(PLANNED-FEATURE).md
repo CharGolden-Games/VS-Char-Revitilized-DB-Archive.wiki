@@ -1,4 +1,4 @@
-New with Char Engine 1.0.0!
+New with Char Engine (insert version when i finish it here)!
 
 The ability to FINALLY make your own custom states within psych engine.
 you might notice that the mods list is changed to have an extra value.
