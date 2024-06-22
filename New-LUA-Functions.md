@@ -5,3 +5,6 @@ but in case you don't know,
 V = Any value you wanna track/Any text you would like print out. e.g. `'lmao'` or `"lmao"`
 
 Type = The type of trace it is e.g. `info`, `warn/warning`, `err/error`, `fatal`
+
+
+(This is entirely useless if you do not use a version with the Core Debugger enabled (e.g. a release build.))
