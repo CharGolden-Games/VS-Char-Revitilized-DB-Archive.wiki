@@ -5,3 +5,5 @@ but in case you don't know,
 V = Any value you wanna track/Any text you would like print out. e.g. `'lmao'` or `"lmao"`
 
 Type = The type of trace it is e.g. `info`, `warn/warning`, `err/error`, `fatal`
+
+TODO: ADD LINE NUMBER OF WHEN TRACE IS CALLED.
