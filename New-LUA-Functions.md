@@ -1,0 +1,1 @@
+`trace(V (Anything you want), Type (Info, Warn, Warning, Err, Error, Fatal)` This allows you to take advantage of the new ![Custom Traces!](https://github.com/gameygu-0213/VS-Char-Revitilized-Dev-Branch/blob/master/source/backend/TracePassThrough.hx) which let you add little tags to your traces AND show up in the debugger.
