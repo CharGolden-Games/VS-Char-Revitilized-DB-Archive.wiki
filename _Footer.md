@@ -1,0 +1,1 @@
+This wiki is moreso meant to establish new things in this repo
