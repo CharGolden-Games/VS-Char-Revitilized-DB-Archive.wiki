@@ -8,13 +8,17 @@ Accessed in lua (And HScript) scripts via
 
 # Song name to trigger:
 
-songNameToTrigger(songName) -- This converts a song name to 'Triggers <Song Name>' to match the original Marios Madness trigger system
+`songNameToTrigger(songName)`
+
+This converts a song name to 'Triggers <Song Name>' to match the original Marios Madness trigger system
 (Will default to a name formatted to the data path if not specified
 
 
 # Do Trigger
 
-doTrigger(songTrigger, strumTime, value1, value2) -- Actually triggers the.. trigger.
+`doTrigger(songTrigger, strumTime, value1, value2)`
+
+Actually triggers the.. trigger.
 
 [Example lua file](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/tree/1.0-PreRelease-Move/docs/exampleScript/triggers.lua)
 
