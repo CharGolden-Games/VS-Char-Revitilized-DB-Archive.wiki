@@ -5,7 +5,7 @@ this homepage has a 1/1000 chance of being edited further :3
 
 TODO LIST:
 
-> Add Library Versions here.
+> Add Library Versions.
 
 > Finish Custom States/New Mod Type Support
 
