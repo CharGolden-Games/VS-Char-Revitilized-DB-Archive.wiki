@@ -1,1 +1,1 @@
-Welcome to the VS-Char-Revitilized-Dev-Branch wiki!
+Dumb github wikis requiring a homepage named "Home" and only that 😠 
