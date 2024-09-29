@@ -6,17 +6,13 @@ there are 2 functions that are used to determine what to do on triggering, well,
 
 Accessed in lua (And HScript) scripts via
 
-# Song name to trigger:
-
-`songNameToTrigger(songName)`
+### `songNameToTrigger(songName)`
 
 This converts a song name to 'Triggers <Song Name>' to match the original Marios Madness trigger system
 (Will default to a name formatted to the data path if not specified
 
 
-# Do Trigger
-
-`doTrigger(songTrigger, strumTime, value1, value2)`
+### `doTrigger(songTrigger, strumTime, value1, value2)`
 
 Actually triggers the.. trigger.
 
