@@ -1,3 +1,1 @@
-Me - Did the whole wiki so far
-
-dont worry this is just a placeholder page, i intend to actually use this later
+[Mario's Madness Team](https://gamebanana.com/mods/359554) | The idea of having an event for hardcoded events
