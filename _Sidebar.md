@@ -2,10 +2,10 @@
 
 ### any links that re-link to the homepage have yet to be made!
 
-> [Home Page](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/wiki/Home:-VS-Char-Revitalized:-Wiki)
+> # [Home Page](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/wiki/Home:-VS-Char-Revitalized:-Wiki)
 
-> [Song Triggers](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/wiki/Song-Triggers)
+> # [Song Triggers](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/wiki/Song-Triggers)
 
-> [Custom States (WORK IN PROGRESS)](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/wiki/Home:-VS-Char-Revitalized:-Wiki)
+> # [Custom States (WORK IN PROGRESS)](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/wiki/Home:-VS-Char-Revitalized:-Wiki)
 
-> [Funny ToDo List](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/wiki/Todo-List)
+> # [Funny ToDo List](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/wiki/Todo-List)
