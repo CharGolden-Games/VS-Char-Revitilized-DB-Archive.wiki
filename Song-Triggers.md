@@ -6,9 +6,17 @@ Accessed in lua (And HScript) scripts via
 
 ### `doTrigger(songTrigger, strumTime, value1, value2)`
 
-Defaults to whatever the name is in Chart Editor <E.g. "Philly Nice" is "Triggers Philly Nice" and "triple-trouble" (Although in source it becomes "Triggers Triple Trouble") is "Triggers triple-trouble"> 
+`songTrigger`: Defaults to whatever the name is in Chart Editor <E.g. "Philly Nice" is "Triggers Philly Nice" and "triple-trouble" (Although in source it becomes "Triggers Triple Trouble") is "Triggers triple-trouble"> 
+
+`strumTime` Unneeded except for triggerEvent() in source, which requires strumTime
+
+`value1`: The trigger to look for
+
+`value2`: If the trigger has arguments, specify here!
 
 (WORKING ON THE ABILITY TO CHANGE THE NAME OF THE TRIGGERS!)
+
+# Example Files
 
 [Example lua file](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/tree/1.0-PreRelease-Move/docs/exampleScript/triggers.lua)
 
