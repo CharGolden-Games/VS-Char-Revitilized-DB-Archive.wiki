@@ -6,6 +6,8 @@ Accessed in lua (And HScript) scripts via
 
 ### `doTrigger(songTrigger, strumTime, value1, value2)`
 
+if in HScript: `doTrigger(songTrigger:String, strumTime:Float, value1:Float, value2:Dynamic)`
+
 `songTrigger`: Defaults to whatever the name is in Chart Editor <E.g. "Philly Nice" is "Triggers Philly Nice" and "triple-trouble" (Although in source it becomes "Triggers Triple Trouble") is "Triggers triple-trouble"> 
 
 `strumTime` Unneeded except for triggerEvent() in source, which requires strumTime
