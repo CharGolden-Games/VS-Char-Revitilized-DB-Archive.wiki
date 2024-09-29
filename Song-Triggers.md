@@ -1,4 +1,4 @@
-## Since [VS Char Revitalized vIndev-1](https://Put_a_link_to_the_correct_commit.here)
+# Since [VS Char Revitalized vIndev-1](https://Put_a_link_to_the_correct_commit.here)
 
 Song Triggers is a concept originally done in Marios Madness where, by tying hardcoded events to chart events you can use everything you already had access to in source, but can be set to only trigger on certain songs. i explained this badly im quite sure.
 
