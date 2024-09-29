@@ -1,6 +1,6 @@
 # Since [VS Char Revitalized vIndev-1](https://Put_a_link_to_the_correct_commit.here)
 
-Song Triggers is a concept originally done in Marios Madness where, by tying hardcoded events to chart events you can use everything you already had access to in source, but can be set to only trigger on certain songs. i explained this badly im quite sure.
+Song Triggers is a concept originally done in [Marios Madness](https://github.com/Dewott2501/Mario-Madness/blob/main/source/PlayState.hx#L9489) where, by tying hardcoded events to chart events you can use everything you already had access to in source, but can be set to only trigger on certain songs. i explained this badly im quite sure.
 
 there are 2 functions that are used to determine what to do on triggering, well, a trigger
 
