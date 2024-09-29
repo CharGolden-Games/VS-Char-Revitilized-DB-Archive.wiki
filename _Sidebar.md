@@ -19,3 +19,5 @@
 > [Overwriting Existing States](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/wiki/Home:-VS-Char-Revitalized:-Wiki)
 
 > # [Funny ToDo List](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/wiki/Todo-List)
+
+> [Credits](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/wiki/Home:-VS-Char-Revitalized:-Wiki)
