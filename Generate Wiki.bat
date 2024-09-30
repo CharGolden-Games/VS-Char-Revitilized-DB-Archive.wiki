@@ -1,4 +1,4 @@
 @echo off
-echo BUILDING WIKI!
+echo CREATING WIKI FILES!
 python wikiBuild/main.py
 pause
