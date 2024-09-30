@@ -1,1 +1,1 @@
-> VS Char Revitalized Wiki v2.5h
+> VS Char Revitalized Wiki v2.6
