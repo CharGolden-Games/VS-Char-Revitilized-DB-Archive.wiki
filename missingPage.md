@@ -1,6 +1,6 @@
 # That link you clicked, is either invalid or doesn't exist! why not go back to the [Homepage](vs-char-revitalized-wiki-homepage)
 
- > Current Links i have yet to write (If it looks like this, its a sub link):
+### Current Links i have yet to write (If it looks greyed-out, its a sub link):
 
 > - songNameToTrigger(songName, isEventPushed)
 
