@@ -1,4 +1,11 @@
 from subprocess import *
+from datetime import datetime
+
+time = str(datetime.today().strftime('%d_%m_%Y-%H_%M_%S'))
+filname = "logs/wikiBuild-" + time + ".log"
+
+def getFilename():
+    return filname
 
 def pullFromGithub():
     try:
@@ -12,14 +19,17 @@ def pullFromGithub():
         print('Got an error!' + str(e))
         return
 
-def pushToGithub():
+def pushToGithub(commitMsg:str):
+    finalMsg = commitMsg
+    if finalMsg == 'none':
+        finalMsg = 'Commit from Python Script'
     try:
         print(check_output(['git', 'add', '*']))
     except SubprocessError as e:
         print('Got an error!' + str(e))
         return
     try:
-        print(check_output(['git', 'commit', '-m', 'Commit from Python Script']))
+        print(check_output(['git', 'commit', '-m', finalMsg]))
     except SubprocessError as e:
         print('Got an error!' + str(e))
         return
