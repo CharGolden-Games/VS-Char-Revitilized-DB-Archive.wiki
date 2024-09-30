@@ -1,6 +1,6 @@
 Basically, i wanted to be able to code multiple events into 1 reuseable event.
 
-#<!--exclude--> Since [VS Char Revitalized vIndev-1](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/commit/dddc44ec117147022dcd0e8e0d1253d6dd488731)
+# <!--exclude--> Since [VS Char Revitalized vIndev-1](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/commit/dddc44ec117147022dcd0e8e0d1253d6dd488731)
 
 Song Triggers is a concept originally done in [Marios Madness](https://github.com/Dewott2501/Mario-Madness/blob/main/source/PlayState.hx#L9489) where, by tying hardcoded events to chart events you can use everything you already had access to in source, but can be set to only trigger on certain songs. i explained this badly im quite sure.
 

@@ -92,7 +92,7 @@ for file in validFiles:
             isSubLink.append(False)
         for line in fileToRead.splitlines():
             if line.startswith('#'):
-                if not line.startswith('#<!--exclude-->'):
+                if not line.__contains__('<!--exclude-->'):
                     print('Making Sidebar link for: "' + line + '"')
                     pageTitles.append(lineToLink(line))
                     pageLinks.append(file.replace('.md', '') + linkToLineLink(line))
