@@ -9,9 +9,9 @@
 
 > [songNameToTrigger(songName, isEventPushed)](VS-Char-Revitalized-Wiki-Homepage.md)
 
-> [doTrigger(songTrigger, strumTime, value1, value2)](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/wiki/Song-Triggers#since-vs-char-revitalized-vindev-1)
+> [doTrigger(songTrigger, strumTime, value1, value2)](Song-Triggers.md#since-vs-char-revitalized-vindev-1)
 
-> [Examples - doTrigger](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/wiki/Song-Triggers#examples---dotrigger)
+> [Examples - doTrigger](Song-Triggers.md#examples---dotrigger)
 
 > # [Custom States (WORK IN PROGRESS)](VS-Char-Revitalized-Wiki-Homepage.md)
 
