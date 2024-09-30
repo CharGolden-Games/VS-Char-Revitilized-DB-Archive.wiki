@@ -27,7 +27,5 @@
 
 > # [Credits](Credits.md)
 
-This Sidebar was created by Char.
-
 >[!NOTE]
 > Char's Wiki Sidebar v1.2
