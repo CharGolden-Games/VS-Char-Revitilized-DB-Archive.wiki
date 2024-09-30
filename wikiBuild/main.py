@@ -152,7 +152,7 @@ if check == 'n' or check == 'N':
     print('Damn, not writing anything')
 
 
-finalFile = "# That link you clicked, is either invalid or doesn't exist! why not go back to the [Homepage](VS-Char-Revitalized-Wiki-Homepage)\n\nCurrent Links i have yet to write:\n\n"
+finalFile = "# That link you clicked, is either invalid or doesn't exist! why not go back to the [Homepage](" + pageLinks[0] + ")\n\nCurrent Links i have yet to write:\n\n"
 
 for i in range(missingPages.__len__()):
     finalFile += '- ' + missingPages[i] + '\n\n'
