@@ -3,7 +3,7 @@ from datetime import datetime
 
 time = str(datetime.today().strftime('%d_%m_%Y-%H_%M_%S'))
 filname = "logs/wikiBuild-" + time + ".log"
-formattedTime = str(datetime.today().strftime('%d/%m/%Y %H:%M:%S'))
+formattedTime = str(datetime.today().strftime('%m/%d/%Y %H:%M:%S'))
 
 def getFilename():
     return filname
