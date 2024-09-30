@@ -151,7 +151,9 @@ finalFile = getVer('wikiTitle.txt') + '\n\n'
 
 def constructPage(title:str, link:str, isSubLink:bool):
     linkStarter = '# '
-    if isSubLink: linkStarter = ''
+    if isSubLink: 
+        linkStarter = ''
+        title = '***' + title + '***'
     return '> ' + linkStarter + '[' + title + ']' + '(' + link + ')'
 
 missingPages:list[str] = []
