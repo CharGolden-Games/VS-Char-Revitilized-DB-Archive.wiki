@@ -45,6 +45,7 @@ isSubLink:list[bool] = []
 
 def convertToTitle(title:str):
     title = title.replace('<!--Title: ', '')
+    title = title.replace('<!--Title:', '')
     title = title.replace('-->', '')
     print(title)
     return title
@@ -57,6 +58,7 @@ def fileToTitle(file:str):
 
 def missingPageToLink(page:str):
     page = page.replace('<!--Missing Page: ', '')
+    page = page.replace('<!--Missing Page:', '')
     page = page.replace('-->', '')
     pageTitles.append(page)
     pageLinks.append('missingPage')
