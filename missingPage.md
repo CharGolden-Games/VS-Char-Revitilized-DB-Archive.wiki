@@ -1,0 +1,1 @@
+# That link you clicked, is either invalid or doesn't exist! why not go back to the [Homepage](VS-Char-Revitalized-Wiki-Homepage)
