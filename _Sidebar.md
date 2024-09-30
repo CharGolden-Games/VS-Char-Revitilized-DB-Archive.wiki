@@ -10,6 +10,8 @@
 
 > [doTrigger(songTrigger, strumTime, value1, value2)](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/wiki/Song-Triggers#since-vs-char-revitalized-vindev-1)
 
+> [Examples - doTrigger](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/wiki/Song-Triggers#examples---dotrigger)
+
 > # [Custom States (WORK IN PROGRESS)](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/wiki/VS-Char-Revitalized-Wiki-Homepage)
 
 > [Basics](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/wiki/VS-Char-Revitalized-Wiki-Homepage)
