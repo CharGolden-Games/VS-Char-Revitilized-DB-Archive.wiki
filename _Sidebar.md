@@ -26,6 +26,8 @@
 
 > [Overwriting Existing States](missingpage)
 
+> [Custom Substates](missingpage)
+
 >[!NOTE]
 > Char's Wiki Sidebar v1.3h
 
