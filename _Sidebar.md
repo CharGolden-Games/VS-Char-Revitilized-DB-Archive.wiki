@@ -4,6 +4,8 @@
 
 > # [Credits](credits)
 
+> # [Library Versions (Not Finished)](library-versions)
+
 > # [Song Triggers](song-triggers)
 
 > [songNameToTrigger(songName)](song-triggers#songnametotriggersongname)
