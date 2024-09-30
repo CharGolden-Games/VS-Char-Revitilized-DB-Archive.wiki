@@ -178,6 +178,16 @@ if check == 'y' or check == 'Y':
     file.write(finalFile)
     file.close()
 
+
+footer = '> VS Char Revitalized Wiki v'
+footer += getVer('wikiVersion.txt')
+
+check = input('does the final file look right? y/n ')
+if check == 'y' or check == 'Y':
+    file = open('_Footer.md', 'w')
+    file.write(footer)
+    file.close()
+
 check = input('Push to github now? ')
 if check == 'y' or check == 'Y':
     finalMsg = input('Commit Message: ')
