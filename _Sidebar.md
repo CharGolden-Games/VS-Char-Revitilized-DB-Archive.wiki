@@ -6,6 +6,20 @@
 
 > # [Credits](credits)
 
+> # [Custom States (WORK IN PROGRESS)](custom-states)
+
+> [***What is the purpose of Custom States?***](custom-states#what-is-the-purpose-of-custom-states)
+
+> [***Basics***](missingpage)
+
+> [***Advanced Functions***](missingpage)
+
+> [***Overwriting Existing States***](missingpage)
+
+> [***Custom Substates***](missingpage)
+
+> [***Isnt this similar, if not the same concept to another deprecated engine?***](custom-states#isnt-this-similar-if-not-the-same-concept-to-another-deprecated-engine)
+
 > # [Library Versions (Not Finished)](library-versions)
 
 > # [Song Triggers](song-triggers)
@@ -19,18 +33,6 @@
 > [***Examples - songNameToTrigger***](song-triggers#examples---songnametotrigger)
 
 > # [Funny ToDo list](todo-list)
-
-> # [Custom States (WORK IN PROGRESS)](missingpage)
-
-> [***Basics***](missingpage)
-
-> [***Advanced Functions***](missingpage)
-
-> [***Overwriting Existing States***](missingpage)
-
-> [***Custom Substates***](missingpage)
-
-> [***Isnt this a certain engine's feature though?***](missingpage)
 
 >[!NOTE]
 > Char's Wiki Sidebar v1.4
