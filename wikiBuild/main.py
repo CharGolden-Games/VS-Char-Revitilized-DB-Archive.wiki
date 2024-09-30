@@ -81,10 +81,12 @@ def lineToLink(line:str):
     return line
 
 print("Valid Files:")
+
+homePage = 'vs-char-revitalized-wiki-homepage.md'
 for file in validFiles:
-    if not (file.lower()).__contains__('home'):
-        print('Creating Sidebar Link For: "' + file + '"')
-        fileToRead = open(file); fileToRead = fileToRead.read()
+    print('Creating Sidebar Link For: "' + file + '"')
+    fileToRead = open(file); fileToRead = fileToRead.read()
+    if not file.lower() == homePage:
         if not fileToRead.startswith('<!--Title') and not fileToRead.startswith('<!--exclude-->'):
             pageTitles.append(fileToTitle(file))
             print('Title: ' + fileToTitle(file))
@@ -106,10 +108,28 @@ for file in validFiles:
             if line.startswith('<!--Missing Page:'):
                 missingPageToLink(line)
                 isSubLink.append(True)
-    if file.lower()== 'vs-char-revitalized-wiki-homepage.md':
+    if file.lower() == homePage:
+        pos = 0
         pageLinks.insert(0, 'vs-char-revitalized-wiki-homepage')
         pageTitles.insert(0, 'Home Page')
         isSubLink.insert(0, False)
+        for line in fileToRead.splitlines():
+            if line.startswith('#'):
+                pos += 1
+                if not line.__contains__('<!--exclude-->'):
+                    print('Making Sidebar link for: "' + line + '"')
+                    pageTitles.insert(pos, lineToLink(line))
+                    pageLinks.insert(pos, file.replace('.md', '') + linkToLineLink(line))
+                    print(file.replace('.md', '') + linkToLineLink(line))
+                    isSubLink.insert(pos, True)
+            if line.startswith('<!--Missing Page:'):
+                pos += 1
+                line = line.replace('<!--Missing Page: ', '')
+                line = line.replace('<!--Missing Page:', '')
+                line = line.replace('-->', '')
+                pageTitles.insert(pos, line)
+                pageLinks.insert(pos, 'missingPage')
+                isSubLink.insert(pos, True)
 
 print('Fake Files:')
 for file in fakeFiles:

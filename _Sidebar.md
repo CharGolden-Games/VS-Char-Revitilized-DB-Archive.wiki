@@ -2,6 +2,8 @@
 
 > # [Home Page](vs-char-revitalized-wiki-homepage)
 
+> [General Info](vs-char-revitalized-wiki-homepage#general-info)
+
 > # [Credits](credits)
 
 > # [Library Versions (Not Finished)](library-versions)
