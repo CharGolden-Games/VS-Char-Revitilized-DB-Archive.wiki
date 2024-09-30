@@ -19,5 +19,5 @@
 - lime: 8.0.1
 - linc_luajit: git, to install, use: `haxelib git linc_luajit https://github.com/superpowers04/linc_luajit.git`
 - openfl: 9.3.2
-- SScript: 7.7.0
+- [SScript: 7.7.0 (No longer available via HaxeLib)](https://github.com/CobaltBar/SScript-Archive/blob/main/archives/SScript-7%2C0%2C0.zip)
 - tjson: 1.4.0
