@@ -1,6 +1,7 @@
 import os,atexit,sys
 from datetime import datetime
 from betterLogs import *
+from commitToGithub import *
 
 time = str(datetime.today().strftime('%d_%m_%Y-%H_%M_%S'))
 filname = "logs/wikiBuild-" + time + ".log"
@@ -12,6 +13,10 @@ except OSError as e:
     if message.endswith("file already exists: 'logs/'\""): message = None
 
 create_logFile(filname, "<!-- Char's Wiki Sidebar & Footer Builder v0.1 -->")
+
+print('Pulling from github!')
+
+pullFromGithub()
 
 print('Reading MD files!')
 
@@ -172,5 +177,7 @@ check = input('does the final file look right? y/n')
 if check == 'y' or check == 'Y':
     file = open('missingPage.md', 'w')
     file.write(finalFile)
-if check == 'n' or check == 'N':
-    print('Damn, not writing anything')
+
+check = input('Push to github now?')
+if check == 'y' or check == 'Y':
+    pushToGithub()
