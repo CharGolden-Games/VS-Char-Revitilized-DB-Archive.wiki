@@ -8,9 +8,13 @@
 
 > [Examples - songNameToTrigger](missingpage)
 
-> [Todo List](song-triggers#dotriggersongtrigger-strumtime-value1-value2)
+> [doTrigger(songTrigger, strumTime, value1, value2)](song-triggers#dotriggersongtrigger-strumtime-value1-value2)
 
-> [VS Char Revitalized Wiki Homepage ](song-triggers#examples---dotrigger)
+> [Examples - doTrigger](song-triggers#examples---dotrigger)
+
+> # [Todo List](todo-list)
+
+> # [VS Char Revitalized Wiki Homepage ](vs-char-revitalized-wiki-homepage)
 
 >[!NOTE]
 > Char's Wiki Sidebar v1.3h
