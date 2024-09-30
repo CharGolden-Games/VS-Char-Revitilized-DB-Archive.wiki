@@ -25,7 +25,7 @@
 
 > # [Funny ToDo List](Todo-List.md)
 
-> # [Credits](Credits.md)
+> # [Credits](Credits)
 
 >[!NOTE]
 > Char's Wiki Sidebar v1.2h
