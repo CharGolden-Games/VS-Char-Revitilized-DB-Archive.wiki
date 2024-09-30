@@ -22,7 +22,7 @@
 
 > # [Library Versions](library-versions)
 
-> [***Revitalized Indev Library Versions:***](library-versions#revitalized-indev-library-versions:)
+> [***Revitalized Indev Library Versions***](library-versions#revitalized-indev-library-versions)
 
 > [***VS Char Pre Indev/Revitalized Versions***](library-versions#vs-char-pre-indevrevitalized-versions)
 
