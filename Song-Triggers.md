@@ -20,9 +20,27 @@ if in HScript: `doTrigger(songTrigger:String, strumTime:Float, value1:Float, val
 
 (WORKING ON THE ABILITY TO CHANGE THE NAME OF THE TRIGGERS!)
 
-# Example Files
+# Examples - doTrigger
 
-[Example lua file](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/tree/1.0-PreRelease-Move/docs/exampleScript/triggers.lua)
+Example in lua:
 
-[Example Hscript file](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/tree/1.0-PreRelease-Move/docs/exampleScript/triggersHscript.hx)
+```lua
+
+function doTrigger(songTrigger, strumTime, value1, value2)
+      if songTrigger == 'Triggers Dad Battle' then
+             debugPrint('Dad Battle!')
+      end
+end
+```
+
+Example in Hscript:
+
+```haxe
+
+function doTrigger(songTrigger:String, strumTime:Float, value1:Float, value2:Dynamic) {
+        if (songTrigger == 'Triggers Dad Battle') {
+               debugPrint('Dad Battle!');
+        }
+}
+```
 
