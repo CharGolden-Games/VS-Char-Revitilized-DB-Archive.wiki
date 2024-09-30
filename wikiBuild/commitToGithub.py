@@ -3,6 +3,7 @@ from datetime import datetime
 
 time = str(datetime.today().strftime('%d_%m_%Y-%H_%M_%S'))
 filname = "logs/wikiBuild-" + time + ".log"
+formattedTime = str(datetime.today().strftime('%d/%m/%Y %H:%M:%S'))
 
 def getFilename():
     return filname
@@ -21,8 +22,10 @@ def pullFromGithub():
 
 def pushToGithub(commitMsg:str):
     finalMsg = commitMsg
+    if finalMsg.__contains__('%T'):
+        finalMsg = finalMsg.replace('%T', formattedTime)
     if finalMsg == 'none':
-        finalMsg = 'Commit from Python Script'
+        finalMsg = 'Commit from Python Script on ' + formattedTime
     try:
         print(check_output(['git', 'add', '*']))
     except SubprocessError as e:
