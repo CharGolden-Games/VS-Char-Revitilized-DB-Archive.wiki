@@ -70,7 +70,7 @@ Example in Hscript:
 
 ```haxe
 
-function songNameToTrigger(songName) {
+function songNameToTrigger(songName:String) {
        if (songName == 'dad-battle'){
               return 'Triggers Dad Battle';
        }
