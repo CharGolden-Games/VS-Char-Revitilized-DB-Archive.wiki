@@ -24,4 +24,5 @@
 
 > # [Credits](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/wiki/Credits)
 
-This Sidebar was created by Char. v1.0
+This Sidebar was created by Char.
+> Char's Wiki Sidebar v1.0
