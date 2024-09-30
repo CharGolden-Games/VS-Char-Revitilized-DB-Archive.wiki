@@ -30,4 +30,4 @@
 This Sidebar was created by Char.
 
 >[!NOTE]
-> Char's Wiki Sidebar v1.0
+> Char's Wiki Sidebar v1.2
