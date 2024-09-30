@@ -2,10 +2,6 @@
 
 ### Current Links i have yet to write (If it looks greyed-out, its a sub link):
 
-> - songNameToTrigger(songName, isEventPushed)
-
-> - Examples - songNameToTrigger
-
 - Custom States (WORK IN PROGRESS)
 
 > - Basics

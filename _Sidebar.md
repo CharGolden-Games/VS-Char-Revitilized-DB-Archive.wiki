@@ -6,13 +6,13 @@
 
 > # [Song Triggers](song-triggers)
 
-> [songNameToTrigger(songName, isEventPushed)](missingpage)
-
-> [Examples - songNameToTrigger](missingpage)
+> [songNameToTrigger(songName)](song-triggers#songnametotriggersongname)
 
 > [doTrigger(songTrigger, strumTime, value1, value2)](song-triggers#dotriggersongtrigger-strumtime-value1-value2)
 
 > [Examples - doTrigger](song-triggers#examples---dotrigger)
+
+> [Examples - songNameToTrigger](song-triggers#examples---songnametotrigger)
 
 > # [Funny ToDo list](todo-list)
 
