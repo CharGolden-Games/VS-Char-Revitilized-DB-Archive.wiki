@@ -66,7 +66,7 @@ def missingPageToLink(page:str):
     pageTitles.append(page)
     pageLinks.append('missingPage')
 
-replaceSymbols = ['#', '`', '(', ')', ',', '?']
+replaceSymbols = ['#', '`', '(', ')', ',', '?', '/']
 def linkToLineLink(string:str):
     string = string.replace(' ', '-')
     for symbol in replaceSymbols:

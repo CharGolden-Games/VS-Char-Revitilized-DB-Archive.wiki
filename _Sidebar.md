@@ -22,6 +22,8 @@
 
 > # [Library Versions (Not Finished)](library-versions)
 
+> [***VS Char Pre Indev/Revitalized Versions***](library-versions#vs-char-pre-indevrevitalized-versions)
+
 > # [Song Triggers](song-triggers)
 
 > [***songNameToTrigger(songName)***](song-triggers#songnametotriggersongname)
