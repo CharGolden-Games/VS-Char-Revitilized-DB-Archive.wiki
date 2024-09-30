@@ -1,5 +1,5 @@
 <!-- The resulting file is seperated as line\n\nline so that no formatting issues can occur like things on a newline staying on the previous line -->
-***VS Char Revitalized official (DevBranch) WIKI***
+# ***VS Char Revitalized official (DevBranch) WIKI***
 
 ### any links that re-link to the homepage have yet to be made!
 
