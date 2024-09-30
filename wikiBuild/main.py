@@ -142,7 +142,7 @@ print(finalFile)
 
 check = input('does the final file look right? y/n')
 if check == 'y' or check == 'Y':
-    file = open('sidebarOutput.md', 'w')
+    file = open('_Sidebar.md', 'w')
     file.write(finalFile)
 if check == 'n' or check == 'N':
     print('Damn, not writing anything')
