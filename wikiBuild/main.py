@@ -157,6 +157,7 @@ check = input('does the final file look right? y/n')
 if check == 'y' or check == 'Y':
     file = open('_Sidebar.md', 'w')
     file.write(finalFile)
+    file.close()
 if check == 'n' or check == 'N':
     print('Damn, not writing anything')
 
@@ -177,6 +178,7 @@ check = input('does the final file look right? y/n')
 if check == 'y' or check == 'Y':
     file = open('missingPage.md', 'w')
     file.write(finalFile)
+    file.close()
 
 check = input('Push to github now?')
 if check == 'y' or check == 'Y':
