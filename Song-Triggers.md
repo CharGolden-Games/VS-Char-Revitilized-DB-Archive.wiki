@@ -12,6 +12,8 @@ if in HScript: `songNameToTrigger(songName:String)`
 
 `songName` Self explanatory, formatted to song data path
 
+- This isn't neccassary to put in your scripts, but useful if you wanna make sure a song's triggers will actually trigger.
+
 
 ### `doTrigger(songTrigger, strumTime, value1, value2)`
 
