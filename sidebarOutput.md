@@ -2,8 +2,6 @@
 
 > # [Credits](credits)
 
-> # [Home](home)
-
 > # [Song Triggers](song-triggers)
 
 > [songNameToTrigger(songName, isEventPushed)](missingpage)
@@ -11,6 +9,8 @@
 > [Examples - songNameToTrigger](missingpage)
 
 > [Todo List](song-triggers#dotriggersongtrigger-strumtime-value1-value2)
+
+> [VS Char Revitalized Wiki Homepage ](song-triggers#examples---dotrigger)
 
 >[!NOTE]
 > Char's Wiki Sidebar v1.3h
