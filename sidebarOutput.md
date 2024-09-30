@@ -1,5 +1,7 @@
 # ***VS Char Revitalized official (DevBranch) WIKI***
 
+> # [Home Page](vs-char-revitalized-wiki-homepage)
+
 > # [Credits](credits)
 
 > # [Song Triggers](song-triggers)
@@ -12,9 +14,15 @@
 
 > [Examples - doTrigger](song-triggers#examples---dotrigger)
 
-> # [Todo List](todo-list)
+> # [Funny ToDo list](todo-list)
 
-> # [VS Char Revitalized Wiki Homepage ](vs-char-revitalized-wiki-homepage)
+> # [Custom States (WORK IN PROGRESS)](missingpage)
+
+> [Basics](missingpage)
+
+> [Advanced Functions](missingpage)
+
+> [Overwriting Existing States](missingpage)
 
 >[!NOTE]
 > Char's Wiki Sidebar v1.3h
