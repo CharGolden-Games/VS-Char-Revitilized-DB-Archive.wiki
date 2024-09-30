@@ -28,4 +28,4 @@
 > # [Credits](Credits.md)
 
 >[!NOTE]
-> Char's Wiki Sidebar v1.2
+> Char's Wiki Sidebar v1.2h
