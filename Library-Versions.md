@@ -1,4 +1,4 @@
-# <!--exclude--> Library Versions:
+# Revitalized Indev Library Versions:
 
 - lime:  8.1.2
 - openfl:  9.3.3
