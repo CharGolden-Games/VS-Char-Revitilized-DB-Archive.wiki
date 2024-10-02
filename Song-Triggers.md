@@ -78,3 +78,85 @@ function songNameToTrigger(songName:String) {
        }
 }
 ```
+
+# Adding triggers to existing songs
+
+Of course, obviously theres already triggers set for songs that came with either Base VS Char Revitalized or the (Planned) legacy expansion.
+
+so heres the songs and their triggers!
+
+```haxe
+	       // Current Songs
+			// Unique to Revitalized
+              case 'high-ground':
+                     return 'Triggers High Ground';
+              case 'triple-trouble':
+                     return 'Triggers Triple Trouble';
+		case 'saloon-trouble':
+			return 'Triggers Saloon Troubles';
+		case 'conflicting-views':
+			return 'Triggers Conflicting Views';
+		case 'ambush':
+			return 'Triggers Ambush';
+		case 'origins':
+			return 'Triggers Origins';
+		case 'obligatory-bonus-song':
+			return "Triggers Char's Bonus Song";
+			// Mixes
+		case 'blubber':
+			return 'Triggers Blubber Micheal Mix';
+		case 'junkyard':
+			return 'Triggers Junkyard Zavi Mix';
+              case 'defeat-odd-mix':
+                     return 'Triggers Defeat ODDBLUE Mix';
+              case 'defeat-char-mix':
+                     return 'Triggers Defeat Char Mix';
+
+			// Old Songs
+              case 'high-ground-old':
+                     return 'Triggers High Ground Legacy';
+		case 'free-movies-free':
+			return 'Triggers Wega';
+		case '3-problems':
+			return 'Triggers Triple Trouble Cover Old';
+		case 'slow':
+			return 'Triggers Too Slow Cover';
+		case 'you-can-walk':
+			return "Triggers You Can't Run Cover";
+		case 'vesania':
+			return 'Triggers Vesania Cover';
+		case 'shenanigans':
+			return 'Triggers Shenanigans';
+```
+
+> [!TIP]     
+> To check which cases are already used, refer to [here](https://github.com/CharGoldenYT/VS-Char-Revitilized-Dev-Branch/blob/1.0-PreRelease-Move/source/states/PlayState.hx#L2175)
+
+its pretty simple to add a case to an existing song
+
+in lua:
+
+```lua
+function doTrigger(songTrigger, strumTime, value1, value2)
+      if songTrigger == 'Triggers High Ground' then
+             if value1 == 7 then
+                     debugPrint('Screw You!')
+                     setProperty('camHUD.visible', false)
+             end
+      end
+end
+```
+
+in HScript
+
+```haxe
+function doTrigger(songTrigger:String, strumTime:Float, value1:Float, value2:Dynamic) {
+      if (songTrigger == 'Triggers High Ground') {
+             switch (value1) {
+                     case 7:
+                            debugPrint('Screw You!')
+                            setProperty('camHUD.visible', false)
+              }
+      }
+}
+```

@@ -36,6 +36,8 @@
 
 > [***Examples - songNameToTrigger***](song-triggers#examples---songnametotrigger)
 
+> [***Adding triggers to existing songs***](song-triggers#adding-triggers-to-existing-songs)
+
 > # [Funny ToDo list](todo-list)
 
 >[!NOTE]
